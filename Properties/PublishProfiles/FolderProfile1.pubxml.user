@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--
+https://go.microsoft.com/fwlink/?LinkID=208121.
+-->
+<Project>
+  <PropertyGroup>
+    <_PublishTargetUrl>D:\SuttlejSoft\SS - NTPS5\Mos10Service\Mos10_BarAdapter\bin\Release\net6.0-windows\publish\</_PublishTargetUrl>
+    <History>True|2024-05-03T06:49:50.6414241Z;True|2024-05-03T12:16:22.7767996+05:30;True|2024-05-02T20:31:03.5902868+05:30;True|2024-05-02T12:20:09.2469711+05:30;True|2024-04-30T13:15:04.6061109+05:30;True|2024-04-29T17:01:54.7248094+05:30;True|2024-04-29T16:49:51.9594125+05:30;True|2024-04-25T15:04:55.2807031+05:30;True|2024-04-25T15:03:34.1548871+05:30;</History>
+    <LastFailureDetails />
+  </PropertyGroup>
+</Project>

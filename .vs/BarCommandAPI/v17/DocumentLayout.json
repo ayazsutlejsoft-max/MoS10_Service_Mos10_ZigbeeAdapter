@@ -1,0 +1,198 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\SuttlejSoft\\SS - NTPS5\\Mos10_ZigbeeAdapter\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{14451C98-1547-41E3-900C-BA2322E1E341}|BarCommandAPI.csproj|d:\\suttlejsoft\\ss - ntps5\\mos10_zigbeeadapter\\controllers\\testcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14451C98-1547-41E3-900C-BA2322E1E341}|BarCommandAPI.csproj|solutionrelative:controllers\\testcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14451C98-1547-41E3-900C-BA2322E1E341}|BarCommandAPI.csproj|d:\\suttlejsoft\\ss - ntps5\\mos10_zigbeeadapter\\barcommadapter\\udpformatter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14451C98-1547-41E3-900C-BA2322E1E341}|BarCommandAPI.csproj|solutionrelative:barcommadapter\\udpformatter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14451C98-1547-41E3-900C-BA2322E1E341}|BarCommandAPI.csproj|d:\\suttlejsoft\\ss - ntps5\\mos10_zigbeeadapter\\utility\\commqueuemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14451C98-1547-41E3-900C-BA2322E1E341}|BarCommandAPI.csproj|solutionrelative:utility\\commqueuemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14451C98-1547-41E3-900C-BA2322E1E341}|BarCommandAPI.csproj|d:\\suttlejsoft\\ss - ntps5\\mos10_zigbeeadapter\\barcommadapter\\zigbeeudpipadapter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14451C98-1547-41E3-900C-BA2322E1E341}|BarCommandAPI.csproj|solutionrelative:barcommadapter\\zigbeeudpipadapter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14451C98-1547-41E3-900C-BA2322E1E341}|BarCommandAPI.csproj|d:\\suttlejsoft\\ss - ntps5\\mos10_zigbeeadapter\\dataoperations\\device.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14451C98-1547-41E3-900C-BA2322E1E341}|BarCommandAPI.csproj|solutionrelative:dataoperations\\device.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14451C98-1547-41E3-900C-BA2322E1E341}|BarCommandAPI.csproj|d:\\suttlejsoft\\ss - ntps5\\mos10_zigbeeadapter\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{14451C98-1547-41E3-900C-BA2322E1E341}|BarCommandAPI.csproj|solutionrelative:app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14451C98-1547-41E3-900C-BA2322E1E341}|BarCommandAPI.csproj|d:\\suttlejsoft\\ss - ntps5\\mos10_zigbeeadapter\\dataoperations\\logicalbar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14451C98-1547-41E3-900C-BA2322E1E341}|BarCommandAPI.csproj|solutionrelative:dataoperations\\logicalbar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14451C98-1547-41E3-900C-BA2322E1E341}|BarCommandAPI.csproj|d:\\suttlejsoft\\ss - ntps5\\mos10_zigbeeadapter\\utility\\helper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14451C98-1547-41E3-900C-BA2322E1E341}|BarCommandAPI.csproj|solutionrelative:utility\\helper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14451C98-1547-41E3-900C-BA2322E1E341}|BarCommandAPI.csproj|d:\\suttlejsoft\\ss - ntps5\\mos10_zigbeeadapter\\zigbee\\deepmesh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14451C98-1547-41E3-900C-BA2322E1E341}|BarCommandAPI.csproj|solutionrelative:zigbee\\deepmesh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14451C98-1547-41E3-900C-BA2322E1E341}|BarCommandAPI.csproj|d:\\suttlejsoft\\ss - ntps5\\mos10_zigbeeadapter\\zigbee\\etatag.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14451C98-1547-41E3-900C-BA2322E1E341}|BarCommandAPI.csproj|solutionrelative:zigbee\\etatag.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14451C98-1547-41E3-900C-BA2322E1E341}|BarCommandAPI.csproj|d:\\suttlejsoft\\ss - ntps5\\mos10_zigbeeadapter\\zigbee\\inncomudp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14451C98-1547-41E3-900C-BA2322E1E341}|BarCommandAPI.csproj|solutionrelative:zigbee\\inncomudp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "App.config",
+              "DocumentMoniker": "D:\\SuttlejSoft\\SS - NTPS5\\Mos10_ZigbeeAdapter\\App.config",
+              "RelativeDocumentMoniker": "App.config",
+              "ToolTip": "D:\\SuttlejSoft\\SS - NTPS5\\Mos10_ZigbeeAdapter\\App.config",
+              "RelativeToolTip": "App.config",
+              "ViewState": "AQIAAMUAAAAAAAAAAADgv9gAAAALAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2024-06-28T12:22:11.362Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TestController.cs",
+              "DocumentMoniker": "D:\\SuttlejSoft\\SS - NTPS5\\Mos10_ZigbeeAdapter\\Controllers\\TestController.cs",
+              "RelativeDocumentMoniker": "Controllers\\TestController.cs",
+              "ToolTip": "D:\\SuttlejSoft\\SS - NTPS5\\Mos10_ZigbeeAdapter\\Controllers\\TestController.cs",
+              "RelativeToolTip": "Controllers\\TestController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAASAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-16T07:05:00.45Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LogicalBar.cs",
+              "DocumentMoniker": "D:\\SuttlejSoft\\SS - NTPS5\\Mos10_ZigbeeAdapter\\DataOperations\\LogicalBar.cs",
+              "RelativeDocumentMoniker": "DataOperations\\LogicalBar.cs",
+              "ToolTip": "D:\\SuttlejSoft\\SS - NTPS5\\Mos10_ZigbeeAdapter\\DataOperations\\LogicalBar.cs",
+              "RelativeToolTip": "DataOperations\\LogicalBar.cs",
+              "ViewState": "AQIAADgBAAAAAAAAAAArwFsBAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-12T08:03:25.97Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Helper.cs",
+              "DocumentMoniker": "D:\\SuttlejSoft\\SS - NTPS5\\Mos10_ZigbeeAdapter\\utility\\Helper.cs",
+              "RelativeDocumentMoniker": "utility\\Helper.cs",
+              "ToolTip": "D:\\SuttlejSoft\\SS - NTPS5\\Mos10_ZigbeeAdapter\\utility\\Helper.cs",
+              "RelativeToolTip": "utility\\Helper.cs",
+              "ViewState": "AQIAALECAAAAAAAAAAAIwL0CAAA9AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-04T14:03:13.221Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "EtaTag.cs",
+              "DocumentMoniker": "D:\\SuttlejSoft\\SS - NTPS5\\Mos10_ZigbeeAdapter\\Zigbee\\EtaTag.cs",
+              "RelativeDocumentMoniker": "Zigbee\\EtaTag.cs",
+              "ToolTip": "D:\\SuttlejSoft\\SS - NTPS5\\Mos10_ZigbeeAdapter\\Zigbee\\EtaTag.cs",
+              "RelativeToolTip": "Zigbee\\EtaTag.cs",
+              "ViewState": "AQIAAIIAAAAAAAAAAAAuwJ8AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-03T09:03:22.625Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "InnComUdp.cs",
+              "DocumentMoniker": "D:\\SuttlejSoft\\SS - NTPS5\\Mos10_ZigbeeAdapter\\Zigbee\\InnComUdp.cs",
+              "RelativeDocumentMoniker": "Zigbee\\InnComUdp.cs",
+              "ToolTip": "D:\\SuttlejSoft\\SS - NTPS5\\Mos10_ZigbeeAdapter\\Zigbee\\InnComUdp.cs",
+              "RelativeToolTip": "Zigbee\\InnComUdp.cs",
+              "ViewState": "AQIAAIcBAAAAAAAAAAAAwKUBAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-02T10:26:01.915Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DeepMesh.cs",
+              "DocumentMoniker": "D:\\SuttlejSoft\\SS - NTPS5\\Mos10_ZigbeeAdapter\\Zigbee\\DeepMesh.cs",
+              "RelativeDocumentMoniker": "Zigbee\\DeepMesh.cs",
+              "ToolTip": "D:\\SuttlejSoft\\SS - NTPS5\\Mos10_ZigbeeAdapter\\Zigbee\\DeepMesh.cs",
+              "RelativeToolTip": "Zigbee\\DeepMesh.cs",
+              "ViewState": "AQIAAC4BAAAAAAAAAAAYwEQBAABLAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-02T10:02:19.774Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Device.cs",
+              "DocumentMoniker": "D:\\SuttlejSoft\\SS - NTPS5\\Mos10_ZigbeeAdapter\\DataOperations\\Device.cs",
+              "RelativeDocumentMoniker": "DataOperations\\Device.cs",
+              "ToolTip": "D:\\SuttlejSoft\\SS - NTPS5\\Mos10_ZigbeeAdapter\\DataOperations\\Device.cs",
+              "RelativeToolTip": "DataOperations\\Device.cs",
+              "ViewState": "AQIAAAoAAAAAAAAAAAAswBcAAAAWAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-28T13:14:30.612Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ZigBeeUdpIPAdapter.cs",
+              "DocumentMoniker": "D:\\SuttlejSoft\\SS - NTPS5\\Mos10_ZigbeeAdapter\\barcommadapter\\ZigBeeUdpIPAdapter.cs",
+              "RelativeDocumentMoniker": "barcommadapter\\ZigBeeUdpIPAdapter.cs",
+              "ToolTip": "D:\\SuttlejSoft\\SS - NTPS5\\Mos10_ZigbeeAdapter\\barcommadapter\\ZigBeeUdpIPAdapter.cs",
+              "RelativeToolTip": "barcommadapter\\ZigBeeUdpIPAdapter.cs",
+              "ViewState": "AQIAABQKAAAAAAAAAAAYwCoKAAAtAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-28T13:08:12.712Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UDPFormatter.cs",
+              "DocumentMoniker": "D:\\SuttlejSoft\\SS - NTPS5\\Mos10_ZigbeeAdapter\\barcommadapter\\UDPFormatter.cs",
+              "RelativeDocumentMoniker": "barcommadapter\\UDPFormatter.cs",
+              "ToolTip": "D:\\SuttlejSoft\\SS - NTPS5\\Mos10_ZigbeeAdapter\\barcommadapter\\UDPFormatter.cs",
+              "RelativeToolTip": "barcommadapter\\UDPFormatter.cs",
+              "ViewState": "AQIAADEAAAAAAAAAAAAQwE0AAABMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-15T15:42:47.882Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CommQueueManager.cs",
+              "DocumentMoniker": "D:\\SuttlejSoft\\SS - NTPS5\\Mos10_ZigbeeAdapter\\utility\\CommQueueManager.cs",
+              "RelativeDocumentMoniker": "utility\\CommQueueManager.cs",
+              "ToolTip": "D:\\SuttlejSoft\\SS - NTPS5\\Mos10_ZigbeeAdapter\\utility\\CommQueueManager.cs",
+              "RelativeToolTip": "utility\\CommQueueManager.cs",
+              "ViewState": "AQIAANUAAAAAAAAAAAAnwOsAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-28T12:22:11.369Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

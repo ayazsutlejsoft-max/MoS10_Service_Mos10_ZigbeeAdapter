@@ -1,0 +1,185 @@
+﻿
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net6.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="barevents\**" />
+    <Compile Remove="flexibar\**" />
+    <Compile Remove="gnu.io\**" />
+    <Compile Remove="hhucommadapter\**" />
+    <Compile Remove="Hibernate\**" />
+    <Compile Remove="pmscommadapter\**" />
+    <Compile Remove="ProcessPackets\**" />
+    <Content Remove="barevents\**" />
+    <Content Remove="flexibar\**" />
+    <Content Remove="gnu.io\**" />
+    <Content Remove="hhucommadapter\**" />
+    <Content Remove="Hibernate\**" />
+    <Content Remove="pmscommadapter\**" />
+    <Content Remove="ProcessPackets\**" />
+    <EmbeddedResource Remove="barevents\**" />
+    <EmbeddedResource Remove="flexibar\**" />
+    <EmbeddedResource Remove="gnu.io\**" />
+    <EmbeddedResource Remove="hhucommadapter\**" />
+    <EmbeddedResource Remove="Hibernate\**" />
+    <EmbeddedResource Remove="pmscommadapter\**" />
+    <EmbeddedResource Remove="ProcessPackets\**" />
+    <None Remove="barevents\**" />
+    <None Remove="flexibar\**" />
+    <None Remove="gnu.io\**" />
+    <None Remove="hhucommadapter\**" />
+    <None Remove="Hibernate\**" />
+    <None Remove="pmscommadapter\**" />
+    <None Remove="ProcessPackets\**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Remove="barcommadapter\BarCommandInProcess.cs" />
+    <Compile Remove="barcommadapter\BarCommQueue.cs" />
+    <Compile Remove="barcommadapter\BarCommQueueBucketizer.cs" />
+    <Compile Remove="barcommadapter\CommandStatus.cs" />
+    <Compile Remove="barcommadapter\pluginparams\ModelParamMap.cs" />
+    <Compile Remove="barcommadapter\SerialBarAdapter.cs" />
+    <Compile Remove="barcommadapter\SerialTcpIpAdapter.cs" />
+    <Compile Remove="barcommadapter\UDPFormatter - Old.cs" />
+    <Compile Remove="barcommadapter\UDPFormatter_Old.cs" />
+    <Compile Remove="barcommadapter\UdpIpAdapter - RD.cs" />
+    <Compile Remove="barcommadapter\UdpIpAdapter.cs" />
+    <Compile Remove="barcommadapter\UdpIPAdapter_2.cs" />
+    <Compile Remove="barcommadapter\UdpIPAdapter_3.cs" />
+    <Compile Remove="Controllers\CommandController.cs" />
+    <Compile Remove="DataOperations\Alarm.cs" />
+    <Compile Remove="DataOperations\BarPhyPluginDoor.cs" />
+    <Compile Remove="DataOperations\BarPhyPluginDoorComponent.cs" />
+    <Compile Remove="DataOperations\BarPhyPluginIrShelf.cs" />
+    <Compile Remove="DataOperations\Device_org.cs" />
+    <Compile Remove="DataOperations\Hotel_org.cs" />
+    <Compile Remove="utility\BaseThread.cs" />
+    <Compile Remove="utility\Clock.cs" />
+    <Compile Remove="utility\Constants.cs" />
+    <Compile Remove="utility\DateTimeHelper.cs" />
+    <Compile Remove="utility\Formats.cs" />
+    <Compile Remove="utility\InvalidMesgSizeException.cs" />
+    <Compile Remove="utility\Log4NetHelper.cs" />
+    <Compile Remove="utility\MesgTooSmallException.cs" />
+    <Compile Remove="utility\SaleMsgnrToPms.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Remove="nlog.config" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Remove="Mos10_BarAdapter.zip" />
+    <None Remove="NewChngs_1502.zip" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="nlog.config" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="DocumentFormat.OpenXml" Version="3.0.0-beta0002" />
+    <PackageReference Include="itext7.bouncy-castle-adapter" Version="8.0.1" />
+    <PackageReference Include="itext7.pdfhtml" Version="5.0.1" />
+    <PackageReference Include="Microsoft.AspNet.WebApi.Client" Version="5.2.9" />
+    <PackageReference Include="Microsoft.Extensions.Hosting.WindowsServices" Version="6.0.0" />
+    <PackageReference Include="Microsoft.Extensions.Logging.Log4Net.AspNetCore" Version="6.1.0" />
+    <PackageReference Include="Microsoft.VisualStudio.Services.Client" Version="16.170.0" />
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.1" />
+    <PackageReference Include="PropertyOrFieldInfo" Version="1.1.1" />
+    <PackageReference Include="System.Configuration.ConfigurationManager" Version="6.0.0" />
+    <PackageReference Include="System.IO.Ports" Version="6.0.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="BarCommandOps">
+      <HintPath>..\Mos10 Service\Libraries\BarCommandOps.dll</HintPath>
+    </Reference>
+    <Reference Include="BarEventsOps">
+      <HintPath>..\Mos10 Service\Libraries\BarEventsOps.dll</HintPath>
+    </Reference>
+    <Reference Include="BarModelBsnsOps">
+      <HintPath>..\Mos10 Service\Libraries\BarModelBsnsOps.dll</HintPath>
+    </Reference>
+    <Reference Include="ConfigurationBsnsOps">
+      <HintPath>..\Mos10 Service\Libraries\ConfigurationBsnsOps.dll</HintPath>
+    </Reference>
+    <Reference Include="Dapper">
+      <HintPath>bin\Debug\net6.0-windows\Dapper.dll</HintPath>
+    </Reference>
+    <Reference Include="Dapper.Contrib">
+      <HintPath>bin\Debug\net6.0-windows\Dapper.Contrib.dll</HintPath>
+    </Reference>
+    <Reference Include="HHUBsnsOps">
+      <HintPath>..\Mos10 Service\Libraries\HHUBsnsOps.dll</HintPath>
+    </Reference>
+    <Reference Include="MenuBsnsOps">
+      <HintPath>..\Mos10 Service\Libraries\MenuBsnsOps.dll</HintPath>
+    </Reference>
+    <Reference Include="MMSBsnsOps">
+      <HintPath>..\Mos10 Service\Libraries\MMSBsnsOps.dll</HintPath>
+    </Reference>
+    <Reference Include="MoS10_Common">
+      <HintPath>..\Mos10 Service\Libraries\MoS10_Common.dll</HintPath>
+    </Reference>
+    <Reference Include="MySql.Data">
+      <HintPath>bin\Debug\net6.0\MySql.Data.dll</HintPath>
+    </Reference>
+    <Reference Include="MySQLCmdPrms">
+      <HintPath>bin\Debug\net6.0\MySQLCmdPrms.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json">
+      <HintPath>..\BsnsOps\BarEventsOps\BarEventsOps\bin\Debug\net6.0\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="NTPS5.BsnsOps.Model">
+      <HintPath>..\Mos10 Service\Libraries\NTPS5.BsnsOps.Model.dll</HintPath>
+    </Reference>
+    <Reference Include="NTPS5.Security">
+      <HintPath>bin\Debug\net6.0-windows\NTPS5.Security.dll</HintPath>
+    </Reference>
+    <Reference Include="RefillBsnsOps">
+      <HintPath>..\Mos10 Service\Libraries\RefillBsnsOps.dll</HintPath>
+    </Reference>
+    <Reference Include="ReportsBsnsOps">
+      <HintPath>..\Mos10 Service\Libraries\ReportsBsnsOps.dll</HintPath>
+    </Reference>
+    <Reference Include="ResourcesBsnsOps">
+      <HintPath>..\Mos10 Service\Libraries\ResourcesBsnsOps.dll</HintPath>
+    </Reference>
+    <Reference Include="RijndaelEncryptDecrypt">
+      <HintPath>bin\Debug\net6.0-windows\RijndaelEncryptDecrypt.dll</HintPath>
+    </Reference>
+    <Reference Include="RoomsBsnsOps">
+      <HintPath>..\Mos10 Service\Libraries\RoomsBsnsOps.dll</HintPath>
+    </Reference>
+    <Reference Include="S5NTP.ErrorPublisher">
+      <HintPath>bin\Debug\net6.0\S5NTP.ErrorPublisher.dll</HintPath>
+    </Reference>
+    <Reference Include="S5NTPDBMngt">
+      <HintPath>bin\Debug\net6.0-windows\S5NTPDBMngt.dll</HintPath>
+    </Reference>
+    <Reference Include="Ste.MMS.Model">
+      <HintPath>bin\Debug\net6.0-windows\Ste.MMS.Model.dll</HintPath>
+    </Reference>
+    <Reference Include="System.IO.Ports">
+      <HintPath>bin\Debug\net6.0\System.IO.Ports.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Net.Http.Formatting">
+      <HintPath>bin\Debug\net6.0-windows\System.Net.Http.Formatting.dll</HintPath>
+    </Reference>
+    <Reference Include="UserBsnsOps">
+      <HintPath>..\Mos10 Service\Libraries\UserBsnsOps.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Zigbee\" />
+  </ItemGroup>
+
+</Project>

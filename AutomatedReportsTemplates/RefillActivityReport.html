@@ -1,0 +1,103 @@
+﻿<!DOCTYPE html>
+<html>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+<script src="https://cdn.jsdelivr.net/npm/jquery@3.6.4/dist/jquery.slim.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+<head>
+    <style>
+        tr {
+            vertical-align: top;
+        }
+
+            tr:nth-child(odd) {
+                background-color: rgb(240, 240, 240);
+            }
+
+        th, td {
+            padding-left: 3px;
+            padding-right: 3px;
+        }
+    </style>
+</head>
+<body>
+    <div style="height: 100vh; width: 100vw; font-size: 12px; font-family: Arial, Helvetica, sans-serif; padding: 0px;">
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <div>
+            <p style="text-align: center; padding: 0px; margin: 0px; font-weight: bold;">Minibar Operating System 10</p>
+            <p style="text-align: center; padding: 0px; margin: 0px; font-weight: bold;">{HOTEL_NAME}</p>
+            <p style="text-align: center; padding: 0px; margin: 0px; font-weight: bold;">Refill Activity Report</p>
+            <div class="d-flex">
+                <p style="width: 20%; padding: 0px; margin: 0px; font-weight: bold;">No. Of Records: <span style="font-weight: normal;">{NO_OF_RECORDS}</span></p>
+                <dynamic-date>From: {FROM_DATE}&nbsp;&nbsp;&nbsp;&nbsp;To: {TO_DATE}</dynamic-date>
+                <p style="width: 60%; text-align: center; padding: 0px; margin: 0px; font-weight: bold;">{DATE}</p>
+                <p style="width: 20%; text-align: right; padding: 0px; margin: 0px; font-weight: bold;">Currency: <span style="font-weight: normal;">{CURRENCY}</span></p>
+            </div>
+        </div>
+        <table style="width: 100%;">
+            <thead>
+                <tr style="vertical-align: bottom; color: white; font-weight: bold; background-color: #257ca3;">
+                    <th style="border: rgb(240, 240, 240); border-width: 1px; border-style: solid; width: 14%; text-align: center;">User</th>
+                    <th style="border: rgb(240, 240, 240); border-width: 1px; border-style: solid; width: 12%; text-align: center;">Start Date</th>
+                    <th style="border: rgb(240, 240, 240); border-width: 1px; border-style: solid; width: 12%; text-align: center;">End Date</th>
+                    <th style="border: rgb(240, 240, 240); border-width: 1px; border-style: solid; width: 6%; text-align: center;">Prepared</th>
+                    <th style="border: rgb(240, 240, 240); border-width: 1px; border-style: solid; width: 6%; text-align: center;">Visited</th>
+                    <th style="border: rgb(240, 240, 240); border-width: 1px; border-style: solid; width: 6%; text-align: center;">Refilled</th>
+                    <th style="border: rgb(240, 240, 240); border-width: 1px; border-style: solid; width: 6%; text-align: center;">DND</th>
+                    <th style="border: rgb(240, 240, 240); border-width: 1px; border-style: solid; width: 8%; text-align: center;">Not Visited/Not Refilled</th>
+                    <th style="border: rgb(240, 240, 240); border-width: 1px; border-style: solid; width: 5%; text-align: center;">Refill/Day</th>
+                    <th style="border: rgb(240, 240, 240); border-width: 1px; border-style: solid; width: 6%; text-align: center;">Refill Eff.</th>
+                    <th style="border: rgb(240, 240, 240); border-width: 1px; border-style: solid; width: 8%; text-align: center;">Refill Time</th>
+                    <th style="border: rgb(240, 240, 240); border-width: 1px; border-style: solid; width: 8%; text-align: center;">Service Charge</th>
+                </tr>
+            </thead>
+            <tbody>
+                <dynamic>
+                    <tr>
+                        <td>{USER}</td>
+                        <td style="text-align: right;">{START_DATE}</td>
+                        <td style="text-align: right;">{END_DATE}</td>
+                        <td style="text-align: right;">{PREPARED}</td>
+                        <td style="text-align: right;">{VISITED}</td>
+                        <td style="text-align: right;">{REFILLED}</td>
+                        <td style="text-align: right;">{DND}</td>
+                        <td style="text-align: right;">{NOT_VSTD_RFLD}</td>
+                        <td style="text-align: right;">{RFL_DAY}</td>
+                        <td style="text-align: right;">{RFL_EFF}</td>
+                        <td style="text-align: right;">{RFL_TIME}</td>
+                        <td style="text-align: right;">{SRVC_CHRG}</td>
+                    </tr>
+                </dynamic>
+                {TABLE_DATA}
+                <tr style="font-weight: bold;">
+                    <td></td>
+                    <td></td>
+                    <td style="text-align: right;">Total:</td>
+                    <td style="text-align: right;">{TTL_PRPD}</td>
+                    <td style="text-align: right;">{TTL_VSTD}</td>
+                    <td style="text-align: right;">{TTL_RFLD}</td>
+                    <td style="text-align: right;">{TTL_DND}</td>
+                    <td style="text-align: right;">{TTL_NTVSTD}</td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td style="text-align: right;">{TTL_SRVC_CHRG}</td>
+                </tr>
+            </tbody>
+        </table>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <p style="text-align: center; font-weight: bold; margin-top: auto;">END</p>
+    </div>
+</body>
+</html>

@@ -1,0 +1,196 @@
+﻿<!DOCTYPE html>
+<html>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+<script src="https://cdn.jsdelivr.net/npm/jquery@3.6.4/dist/jquery.slim.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+<head>
+    <style>
+        tr {
+            vertical-align: top;
+        }
+
+            tr:nth-child(odd) {
+                background-color: rgb(240, 240, 240);
+            }
+
+        th, td {
+            padding-left: 3px;
+            padding-right: 3px;
+        }
+    </style>
+</head>
+<body>
+    <div style="height: 100vh; width: 100vw; font-size: 12px; font-family: Arial, Helvetica, sans-serif; padding: 0px;">
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <div>
+            <p style="text-align: center; padding: 0px; margin: 0px; font-weight: bold;">Minibar Operating System 10</p>
+            <p style="text-align: center; padding: 0px; margin: 0px; font-weight: bold;">{HOTEL_NAME}</p>
+            <p style="text-align: center; padding: 0px; margin: 0px; font-weight: bold;">Sales Analysis Report</p>
+            <div class="d-flex">
+                <p style="width: 20%; padding: 0px; margin: 0px; font-weight: bold;">No. Of Records: <span style="font-weight: normal;">{NO_OF_RECORDS}</span></p>
+                <dynamic-date>From: {FROM_DATE}&nbsp;&nbsp;&nbsp;&nbsp;To: {TO_DATE}</dynamic-date>
+                <p style="width: 60%; text-align: center; padding: 0px; margin: 0px; font-weight: bold;">{DATE}</p>
+                <p style="width: 20%; text-align: right; padding: 0px; margin: 0px; font-weight: bold;">Currency: <span style="font-weight: normal;">{CURRENCY}</span></p>
+            </div>
+        </div>
+        <div>
+            <div style="background-color: rgb(240, 240, 240); padding: 6px; margin: 0px;">
+                <div class="row">
+                    <div class="col">
+                        <div class="row"><label class="col-8" style="font-weight: bold">Articles Sold</label><label class="col-4">{ARTCLS_SLD}</label></div>
+                        <div class="row"><label class="col-8" style="font-weight: bold">Used Bar Nights</label><label class="col-4">{USD_BR_NGHTS}</label></div>
+                        <div class="row"><label class="col-8" style="font-weight: bold">Occupied Bar Nights</label><label class="col-4">{OCCPD_BR_NGHTS}</label></div>
+                        <div class="row"><label class="col-8" style="font-weight: bold">Security Locked Bar Nights</label><label class="col-4">{SCRTY_LCKD_BR_NGHTS}</label></div>
+                        <div class="row"><label class="col-8" style="font-weight: bold">Unlocked Bar Nights</label><label class="col-4">{UNLCKD_BR_NGHTS}</label></div>
+                        <div class="row"><label class="col-8" style="font-weight: bold">Average # Of Active Bars</label><label class="col-4">{AVG_NO_OF_ACTV_BRS}</label></div>
+                        <div class="row"><label class="col-8" style="font-weight: bold">Available Bar Nights</label><label class="col-4">{AVLBL_BR_NGHTS}</label></div>
+                    </div>
+                    <div class="col">
+                        <div class="row"><label class="col-8" style="font-weight: bold">Articles Per Check</label><label class="col-4">{ARCLS_PR_CHK}</label></div>
+                        <div class="row"><label class="col-8" style="font-weight: bold">Price Per Article</label><label class="col-4">{PRC_PR_ARTCL}</label></div>
+                        <div class="row"><label class="col-8" style="font-weight: bold">Average Check</label><label class="col-4">{AVG_CHK}</label></div>
+                        <div class="row"><label class="col-8" style="font-weight: bold">Utilization %</label><label class="col-4">{UTLZTN}%</label></div>
+                        <div class="row"><label class="col-8" style="font-weight: bold">Sales Per Occupied Bar</label><label class="col-4">{SLS_PR_OCCPD_BR}</label></div>
+                        <div class="row"><label class="col-8" style="font-weight: bold">Occupancy %</label><label class="col-4">{OCCPNCY}%</label></div>
+                        <div class="row"><label class="col-8" style="font-weight: bold">Sales Per Installed Bar</label><label class="col-4">{SLS_PR_INSTLLD_BR}</label></div>
+                        <div class="row"><label class="col-8" style="font-weight: bold">Sales Per Unlocked Bar</label><label class="col-4">{SLS_PR_UNLCKD_BR}</label></div>
+                    </div>
+                    <div class="col">
+                        <div class="row"><label class="col-8" style="font-weight: bold">Average # Of Attendants</label><label class="col-4">{AVG_NO_OF_ATTNDNTS}</label></div>
+                        <div class="row"><label class="col-8" style="font-weight: bold">Total Hours Worked</label><label class="col-4">{TTL_HRS_WRKD}</label></div>
+                        <div class="row"><label class="col-8" style="font-weight: bold">Total Bars Refilled</label><label class="col-4">{TTL_BRS_RFLLD}</label></div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col">
+                        <table style="width: 50%; margin: auto; background-color: white; border-color: white; border-width: 3px; border-style: solid;">
+                            <thead>
+                                <tr style="vertical-align: bottom; color: white; font-weight: bold; background-color: #257ca3;">
+                                    <th style="width: 10%; border: rgb(240, 240, 240); border-width: 1px; border-style: solid; text-align: center;"></th>
+                                    <th style="width: 8%; border: rgb(240, 240, 240); border-width: 1px; border-style: solid; text-align: center;">Incl Tax</th>
+                                    <th style="width: 8%; border: rgb(240, 240, 240); border-width: 1px; border-style: solid; text-align: center;">Tax</th>
+                                    <th style="width: 8%; border: rgb(240, 240, 240); border-width: 1px; border-style: solid; text-align: center;">Excl Tax</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td style="width: 10%;">All Sales</td>
+                                    <td style="width: 8%; text-align: right;">{ALL_SLS_INCL_TX}</td>
+                                    <td style="width: 8%; text-align: right;">{ALL_SLS_TX}</td>
+                                    <td style="width: 8%; text-align: right;">{ALL_SLS_EXCL_TX}</td>
+                                </tr>
+                                <tr>
+                                    <td style="width: 10%; color: red;">Occlusion</td>
+                                    <td style="width: 8%; text-align: right; color: red;">{OCC_SLS_INCL_TX}</td>
+                                    <td style="width: 8%; text-align: right; color: red;">{OCC_SLS_TX}</td>
+                                    <td style="width: 8%; text-align: right; color: red;">{OCC_SLS_EXCL_TX}</td>
+                                </tr>
+                                <tr style="font-weight: 600;">
+                                    <td style="width: 10%;">Gross Sales</td>
+                                    <td style="width: 8%; text-align: right;">{GRSS_SLS_INCL_TX}</td>
+                                    <td style="width: 8%; text-align: right;">{GRSS_SLS_TX}</td>
+                                    <td style="width: 8%; text-align: right;">{GRSS_SLS_EXCL_TX}</td>
+                                </tr>
+                                <tr style="height: 1px; background-color: rgb(190, 190, 190);">
+                                    <td colspan="4"></td>
+                                </tr>
+                                <tr>
+                                    <td style="width: 10%;">Product Sales Revenue</td>
+                                    <td style="width: 8%; text-align: right;">{PRD_SLS_RVN_INCL_TX}</td>
+                                    <td style="width: 8%; text-align: right;">{PRD_SLS_RVN_TX}</td>
+                                    <td style="width: 8%; text-align: right;">{PRD_SLS_RVN_EXCL_TX}</td>
+                                </tr>
+                                <tr>
+                                    <td style="width: 10%;">Service Charge Revenue</td>
+                                    <td style="width: 8%; text-align: right;">{SRVC_CHRG_RVN_INCL_TX}</td>
+                                    <td style="width: 8%; text-align: right;">{SRVC_CHRG_RVN_TX}</td>
+                                    <td style="width: 8%; text-align: right;">{SRVC_CHRG_RVN_EXCL_TX}</td>
+                                </tr>
+                                <tr style="font-weight: 600;">
+                                    <td style="width: 10%;">Gross Sales Revenue</td>
+                                    <td style="width: 8%; text-align: right;">{GRSS_SLS_RVN_INCL_TX}</td>
+                                    <td style="width: 8%; text-align: right;">{GRSS_SLS_RVN_TX}</td>
+                                    <td style="width: 8%; text-align: right;">{GRSS_SLS_RVN_EXCL_TX}</td>
+                                </tr>
+                                <tr style="height: 1px; background-color: rgb(190, 190, 190);">
+                                    <td colspan="4"></td>
+                                </tr>
+                                <tr style="font-weight: 600;">
+                                    <td style="width: 10%;">Net Sales Revenue</td>
+                                    <td style="width: 8%; text-align: right;"></td>
+                                    <td style="width: 8%; text-align: right;"></td>
+                                    <td style="width: 8%; text-align: right;">{NT_SLS_EXCL_TX}</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+            <div style="margin: 6px; page-break-before: always">
+                <table style="width: 100%; margin: auto;">
+                    <thead>
+                        <tr style="vertical-align: bottom; color: white; font-weight: bold; background-color: #257ca3;">
+                            <th style="width: 10%; border: rgb(240, 240, 240); border-width: 1px; border-style: solid; text-align: center;">Category</th>
+                            <th style="width: 8%; border: rgb(240, 240, 240); border-width: 1px; border-style: solid; text-align: center;">Product Sales</th>
+                            <th style="width: 8%; border: rgb(240, 240, 240); border-width: 1px; border-style: solid; text-align: center;">Service Charge</th>
+                            <th style="width: 8%; border: rgb(240, 240, 240); border-width: 1px; border-style: solid; text-align: center;">Service Charge Tax</th>
+                            <th style="width: 8%; border: rgb(240, 240, 240); border-width: 1px; border-style: solid; text-align: center;">Product Sales Tax</th>
+                            <th style="width: 8%; border: rgb(240, 240, 240); border-width: 1px; border-style: solid; text-align: center;">Gross Sales</th>
+                            <th style="width: 8%; border: rgb(240, 240, 240); border-width: 1px; border-style: solid; text-align: center;">Total Sales Percent</th>
+                            <th style="width: 5%; border: rgb(240, 240, 240); border-width: 1px; border-style: solid; text-align: center;">Cost</th>
+                            <th style="width: 8%; border: rgb(240, 240, 240); border-width: 1px; border-style: solid; text-align: center;">Cost Percent</th>
+                            <th style="width: 8%; border: rgb(240, 240, 240); border-width: 1px; border-style: solid; text-align: center;">Quantity Sold</th>
+                            <th style="width: 8%; border: rgb(240, 240, 240); border-width: 1px; border-style: solid; text-align: center;">Quantity Sold Percent</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <dynamic>
+                            <tr>
+                                <td>{CTGRY}</td>
+                                <td style="text-align: right;">{PRD_SLS}</td>
+                                <td style="text-align: right;">{SRVC_CHRG}</td>
+                                <td style="text-align: right;">{SRVC_CHRG_TX}</td>
+                                <td style="text-align: right;">{PRD_SLS_TX}</td>
+                                <td style="text-align: right;">{GRSS_SLS}</td>
+                                <td style="text-align: right;">{TTL_SLS_PRCNT}%</td>
+                                <td style="text-align: right;">{CST}</td>
+                                <td style="text-align: right;">{CST_PRCNT}%</td>
+                                <td style="text-align: right;">{QTY_SLD}</td>
+                                <td style="text-align: right;">{QTY_SLD_PRCNT}%</td>
+                            </tr>
+                        </dynamic>
+                        {TABLE_DATA}
+                        <tr style="font-weight: bold;">
+                            <td style="text-align: right;">Total:</td>
+                            <td style="text-align: right;">{TTL_PRD_SLS}</td>
+                            <td style="text-align: right;">{TTL_SRVC_CHRG}</td>
+                            <td style="text-align: right;">{TTL_SRVC_CHRG_TX}</td>
+                            <td style="text-align: right;">{TTL_PRD_SLS_TX}</td>
+                            <td style="text-align: right;">{TTL_GRSS_SLS}</td>
+                            <td style="text-align: right;">{TTL_TTL_SLS_PRCNT}%</td>
+                            <td style="text-align: right;">{TTL_CST}</td>
+                            <td style="text-align: right;">{TTL_CST_PRCNT}%</td>
+                            <td style="text-align: right;">{TTL_QTY_SLD}</td>
+                            <td style="text-align: right;">{TTL_QTY_SLD_PRCNT}%</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <p style="text-align: center; font-weight: bold; margin-top: auto;">END</p>
+    </div>
+</body>
+</html>
